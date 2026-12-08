@@ -15,6 +15,8 @@
 
 > **Early preview (0.0.2).** It works end to end, but expect rough edges. All catalog entries are marked _Unverified_ until maintainers have tested them.
 
+PortHub is built with the help of AI tools and checked by the maintainer.
+
 🗺 **Planned work: see [ROADMAP.md](ROADMAP.md).**
 
 ## Download
@@ -30,7 +32,7 @@
   &nbsp;<a href="https://github.com/DrummingBird1/PortHub/releases/latest">All downloads and release notes</a> · <a href="https://github.com/DrummingBird1/PortHub/releases/latest/download/SHA256SUMS">SHA256SUMS</a>
 </p>
 
-The installers are not code-signed yet. See [Install](#install) for SmartScreen and checksum steps.
+The installers are not code-signed yet. See [Install](#install) for SmartScreen and checksum steps. [Code signing policy](docs/CODE_SIGNING.md)
 <p align="center">
   <img src="docs/screenshots/library.png" width="820" alt="PortHub library with game cards">
 </p>
@@ -142,13 +144,17 @@ Project layout: `src/` is the React UI, `src-tauri/src/` is the Rust core, `cata
 
 **Why "Unverified"?** A port is marked _Verified_ only after a maintainer has installed and launched that exact pinned release on that OS.
 
-**Does PortHub phone home?** No. It only contacts `api.github.com` and GitHub's download hosts, and only when you install or check for updates.
+**Does PortHub phone home?** No. It only contacts `api.github.com` and GitHub's download hosts, when you install or check for updates, and at startup to check installed ports (on by default; you can turn it off in Settings).
 
 **The window is blank or black on Linux.** Some GPU/driver setups (and VMs) have WebKitGTK compositing issues. Start PortHub with `WEBKIT_DISABLE_COMPOSITING_MODE=1`.
 
 **macOS?** Not yet.
 
 **Is the Steam Deck supported?** The Linux build works. Game Mode and Deck hardware haven't been tested yet.
+
+## Code signing policy
+
+Releases are not code-signed yet. See the [code signing policy](docs/CODE_SIGNING.md) for roles, privacy and what will be signed.
 
 ## License
 

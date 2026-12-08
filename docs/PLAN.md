@@ -32,7 +32,9 @@ Public at <https://github.com/DrummingBird1/PortHub>. Stack: Tauri 2 + React/Typ
 
 - Licenses: app GPL-3.0-or-later; catalog manifests CC0-1.0.
 - Repo: `DrummingBird1/PortHub`. The catalog lives in `catalog/` for now.
-- Code signing: skipped for now; the release notes explain SmartScreen.
+- Code signing: releases are unsigned for now; the release notes explain SmartScreen. Next step is an application to SignPath Foundation (see [CODE_SIGNING.md](CODE_SIGNING.md)). Open points before applying: the catalog is CC0-1.0 and the `webpki-roots` crate is CDLA-Permissive-2.0 (neither is OSI-approved), and releases need a "Code signing policy" link in their notes.
+- AI disclosure: the README says the project is built with AI help and checked by the maintainer. Any future store page says the same, and posts are not sent to communities that ban AI-assisted projects.
+- Measurement: if there is ever a website, use only the host's built-in cookieless analytics, not Google Analytics.
 - Updater: not enabled yet. When it is, the Tauri updater private key stays with the maintainer and is stored only as a release-environment secret. It is never committed.
 
 ## Done after 0.0.1 (UI redesign)
