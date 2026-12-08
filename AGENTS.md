@@ -1,5 +1,6 @@
 # AGENTS.md — guidance for AI agents and contributors (PortHub)
 
+<!-- prettier-ignore-start -->
 <!-- BEGIN core-rules v1 (generated from the shared core-rules.md; do not edit by hand) -->
 ## Core rules (apply to every agent)
 
@@ -12,6 +13,7 @@
 - Make the smallest change that solves the task. Run this project's own check and test commands (see Run and Test in this file) and say what you ran and what you could not verify.
 - If you have no access to the repository (a chat-only agent), return a unified diff or complete files, and list what the owner should verify.
 <!-- END core-rules -->
+<!-- prettier-ignore-end -->
 
 ## Scope
 
