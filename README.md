@@ -164,4 +164,4 @@ The app is licensed under [GPL-3.0-or-later](LICENSE). The catalog manifests in 
 
 If this project is useful to you, you can support its development:
 
-[Ko-fi](https://ko-fi.com/idanlights) · [Buy Me a Coffee](https://buymeacoffee.com/solvaris) · [Patreon](https://www.patreon.com/c/Solvaris)
+[Ko-fi](https://ko-fi.com/solvaris1) · [Buy Me a Coffee](https://buymeacoffee.com/solvaris) · [Patreon](https://www.patreon.com/c/Solvaris)
